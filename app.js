@@ -816,8 +816,15 @@ function canEmbedYouTube() {
   if (!loc) return false;
   const host = String(loc.hostname || '').toLowerCase();
   const proto = String(loc.protocol || '').toLowerCase();
-  // Les iframes imbriquées (htmlpreview.github.io) et file:// sont bloquées par YouTube.
-  return proto === 'https:' && host !== 'htmlpreview.github.io' && !host.endsWith('.htmlpreview.github.io');
+  // YouTube bloque l'intégration dans file:// et dans les iframes imbriquées
+  // (htmlpreview.github.io charge la page depuis raw.githubusercontent.com).
+  try {
+    if (window.top !== window) return false;
+  } catch {
+    return false;
+  }
+  if (proto !== 'https:') return false;
+  return host.endsWith('.github.io') || host === 'localhost' || host === '127.0.0.1';
 }
 
 function buildModalMedia(resource, config) {
