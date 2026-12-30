@@ -1,0 +1,14 @@
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs & temporary
+*.log
+*.tmp
+*.bak
+
+# Local environment
+.env
+.env.*

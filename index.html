@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AMADOU JANGALMA - Plateforme éducative pour les élèves du primaire à la terminale : vidéos, livres et exercices.">
+  <title>AMADOU JANGALMA | Apprendre du primaire à la terminale</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand" href="#accueil" aria-label="AMADOU JANGALMA - Accueil">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="24" height="24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M16 3L28 9L16 15L4 9L16 3Z" fill="currentColor" fill-opacity="0.95"/>
+            <path d="M7 11.5V17C7 19.8 11 22.5 16 22.5C21 22.5 25 19.8 25 17V11.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            <path d="M28 9V16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            <circle cx="28" cy="17.5" r="1.2" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="brand-name">AMADOU <span class="brand-accent">JANGALMA</span></span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav" aria-label="Ouvrir le menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav" aria-label="Navigation principale">
+        <a href="#accueil" class="nav-link">Accueil</a>
+        <a href="#niveaux" class="nav-link">Niveaux</a>
+        <a href="#ressources" class="nav-link">Ressources</a>
+        <a href="#exercice-jour" class="nav-link">Exercice du jour</a>
+        <a href="#apropos" class="nav-link">À propos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="accueil">
+      <div class="hero-bg-shape hero-bg-shape-a" aria-hidden="true"></div>
+      <div class="hero-bg-shape hero-bg-shape-b" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            La plateforme éducative pour tous
+          </p>
+          <h1>Apprendre, réviser, <span class="text-gradient">réussir.</span></h1>
+          <p class="hero-text">
+            <strong>AMADOU JANGALMA</strong> accompagne les élèves du <strong>primaire à la terminale</strong>
+            avec des vidéos, des livres et des exercices pour progresser en confiance.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#ressources">
+              <span>Découvrir les ressources</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg>
+            </a>
+            <a class="btn btn-secondary" href="#exercice-jour">Tester un exercice</a>
+          </div>
+
+          <div class="hero-trust">
+            <div class="trust-avatars" aria-hidden="true">
+              <span class="avatar" style="background:#fde68a;">P</span>
+              <span class="avatar" style="background:#bfdbfe;">C</span>
+              <span class="avatar" style="background:#bbf7d0;">L</span>
+            </div>
+            <p>Pour les élèves, les parents et les enseignants.</p>
+          </div>
+        </div>
+
+        <div class="hero-panel">
+          <div class="panel-card">
+            <div class="panel-header">
+              <div>
+                <p class="panel-kicker">Ton espace d'apprentissage</p>
+                <h2 class="panel-title">Tout au même endroit</h2>
+              </div>
+              <span class="panel-badge">Gratuit</span>
+            </div>
+
+            <div class="panel-features">
+              <button class="feature-row" data-quick-type="Vidéo" type="button">
+                <span class="feature-icon feature-icon-video" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                </span>
+                <span class="feature-text">
+                  <span class="feature-title">Vidéos explicatives</span>
+                  <span class="feature-desc">Comprendre les leçons facilement</span>
+                </span>
+                <span class="feature-arrow" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l6 6-6 6"/></svg>
+                </span>
+              </button>
+
+              <button class="feature-row" data-quick-type="Livre" type="button">
+                <span class="feature-icon feature-icon-book" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M18 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12V2zm-2 16H6V4h2v8l2.5-1.5L13 12V4h3v14z"/></svg>
+                </span>
+                <span class="feature-text">
+                  <span class="feature-title">Livres &amp; fiches</span>
+                  <span class="feature-desc">Réviser les notions essentielles</span>
+                </span>
+                <span class="feature-arrow" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l6 6-6 6"/></svg>
+                </span>
+              </button>
+
+              <button class="feature-row" data-quick-type="Exercice" type="button">
+                <span class="feature-icon feature-icon-exercise" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25zM20.71 7.04a1 1 0 0 0 0-1.41l-2.34-2.34a1 1 0 0 0-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83z"/></svg>
+                </span>
+                <span class="feature-text">
+                  <span class="feature-title">Exercices pratiques</span>
+                  <span class="feature-desc">S'entraîner et progresser</span>
+                </span>
+                <span class="feature-arrow" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l6 6-6 6"/></svg>
+                </span>
+              </button>
+            </div>
+
+            <div class="panel-stats">
+              <div class="panel-stat">
+                <span class="panel-stat-number" id="statResources">0</span>
+                <span class="panel-stat-label">Ressources</span>
+              </div>
+              <div class="panel-stat">
+                <span class="panel-stat-number">3</span>
+                <span class="panel-stat-label">Niveaux</span>
+              </div>
+              <div class="panel-stat">
+                <span class="panel-stat-number">6</span>
+                <span class="panel-stat-label">Matières</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Niveaux -->
+    <section class="section section-levels" id="niveaux">
+      <div class="container">
+        <div class="section-head section-head-center">
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Les niveaux</p>
+          <h2>Un accompagnement pour chaque étape</h2>
+          <p class="section-lead">Choisis ton niveau pour afficher les ressources adaptées.</p>
+        </div>
+
+        <div class="levels-grid">
+          <button class="level-card" data-level-filter="Primaire" type="button">
+            <div class="level-top">
+              <span class="level-icon level-icon-primary" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l8 4-8 4-8-4 8-4z"/><path d="M6 9v4c0 1.7 2.7 3 6 3s6-1.3 6-3V9"/><path d="M20 9v5"/></svg>
+              </span>
+              <span class="level-tag">CP → CM2</span>
+            </div>
+            <h3>Primaire</h3>
+            <p>Les bases en lecture, calcul, écriture et découverte du monde.</p>
+            <span class="level-cta">Explorer <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></span>
+          </button>
+
+          <button class="level-card" data-level-filter="Collège" type="button">
+            <div class="level-top">
+              <span class="level-icon level-icon-college" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19h16"/><path d="M6 17V7l6-4 6 4v10"/><path d="M9 17v-4h6v4"/><path d="M9 10h.01M12 10h.01M15 10h.01" stroke-linecap="round"/></svg>
+              </span>
+              <span class="level-tag">6e → 3e</span>
+            </div>
+            <h3>Collège</h3>
+            <p>Consolider les connaissances et gagner en méthode dans toutes les matières.</p>
+            <span class="level-cta">Explorer <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></span>
+          </button>
+
+          <button class="level-card" data-level-filter="Lycée" type="button">
+            <div class="level-top">
+              <span class="level-icon level-icon-lycee" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M7 10.5V14c0 1.7 2.2 3 5 3s5-1.3 5-3v-3.5"/><path d="M21 8v6"/></svg>
+              </span>
+              <span class="level-tag">2nde → Tle</span>
+            </div>
+            <h3>Lycée</h3>
+            <p>Approfondir, préparer les épreuves et réussir jusqu'à la terminale.</p>
+            <span class="level-cta">Explorer <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ressources -->
+    <section class="section" id="ressources">
+      <div class="container">
+        <div class="section-head section-head-row">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Bibliothèque</p>
+            <h2>Les ressources</h2>
+            <p class="section-lead">Recherche une leçon, filtre par niveau ou par matière, puis ouvre une ressource.</p>
+          </div>
+          <div class="section-head-aside">
+            <label class="favorites-toggle" for="favoritesOnly">
+              <input type="checkbox" id="favoritesOnly">
+              <span class="favorites-toggle-ui" aria-hidden="true"></span>
+              <span class="favorites-toggle-label">Favoris uniquement</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="filters-panel">
+          <div class="filters-grid">
+            <div class="filter-group filter-group-search">
+              <label class="filter-label" for="searchInput">Rechercher</label>
+              <div class="input-wrap">
+                <span class="input-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+                </span>
+                <input type="search" id="searchInput" class="input" placeholder="Ex. fractions, anglais, dissertation..." autocomplete="off">
+              </div>
+            </div>
+
+            <div class="filter-group">
+              <label class="filter-label" for="levelFilter">Niveau</label>
+              <select id="levelFilter" class="input input-select">
+                <option value="all">Tous les niveaux</option>
+                <option value="Primaire">Primaire</option>
+                <option value="Collège">Collège</option>
+                <option value="Lycée">Lycée</option>
+              </select>
+            </div>
+
+            <div class="filter-group">
+              <label class="filter-label" for="subjectFilter">Matière</label>
+              <select id="subjectFilter" class="input input-select">
+                <option value="all">Toutes les matières</option>
+                <option value="Mathématiques">Mathématiques</option>
+                <option value="Français">Français</option>
+                <option value="Histoire-Géo">Histoire-Géo</option>
+                <option value="Sciences">Sciences</option>
+                <option value="Anglais">Anglais</option>
+                <option value="Philosophie">Philosophie</option>
+              </select>
+            </div>
+
+            <div class="filter-group">
+              <label class="filter-label" for="typeFilter">Type</label>
+              <select id="typeFilter" class="input input-select">
+                <option value="all">Tous les types</option>
+                <option value="Vidéo">Vidéo</option>
+                <option value="Livre">Livre</option>
+                <option value="Exercice">Exercice</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="filters-meta">
+            <p class="results-count" id="resultsCount" aria-live="polite">0 ressource</p>
+            <button type="button" class="btn-text" id="resetFilters">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg>
+              <span>Réinitialiser</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="resources-grid" id="resourcesGrid" aria-label="Liste des ressources">
+          <!-- Cartes générées par app.js -->
+        </div>
+
+        <div class="empty-state" id="emptyState" hidden>
+          <div class="empty-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="38" height="38" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/><path d="M8 11h6"/></svg>
+          </div>
+          <h3>Aucune ressource trouvée</h3>
+          <p>Essaie de changer la recherche ou les filtres.</p>
+          <button type="button" class="btn btn-primary btn-small" id="emptyReset">Effacer les filtres</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Exercice du jour -->
+    <section class="section section-alt" id="exercice-jour">
+      <div class="container quiz-layout">
+        <div class="quiz-copy">
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Pratique rapide</p>
+          <h2>Exercice du jour</h2>
+          <p class="section-lead">Teste tes connaissances en quelques questions. Choisis une réponse puis vérifie ton score.</p>
+          <div class="quiz-benefits">
+            <div class="quiz-benefit">
+              <span class="quiz-benefit-icon" aria-hidden="true">&#10003;</span>
+              <span>Correction immédiate</span>
+            </div>
+            <div class="quiz-benefit">
+              <span class="quiz-benefit-icon" aria-hidden="true">&#10003;</span>
+              <span>Explications simples</span>
+            </div>
+            <div class="quiz-benefit">
+              <span class="quiz-benefit-icon" aria-hidden="true">&#10003;</span>
+              <span>Pour réviser rapidement</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="quiz-card" id="quizCard">
+          <div class="quiz-card-head">
+            <div>
+              <p class="quiz-kicker">Mini-quiz</p>
+              <h3 class="quiz-title">Mathématiques &amp; culture générale</h3>
+            </div>
+            <span class="quiz-progress-pill" id="quizProgress">3 questions</span>
+          </div>
+
+          <div id="quizQuestions" class="quiz-questions">
+            <!-- Questions générées par app.js -->
+          </div>
+
+          <div class="quiz-actions">
+            <button type="button" class="btn btn-primary" id="checkQuizBtn">Vérifier mes réponses</button>
+            <button type="button" class="btn btn-secondary" id="resetQuizBtn">Recommencer</button>
+          </div>
+
+          <div class="quiz-result" id="quizResult" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- À propos -->
+    <section class="section" id="apropos">
+      <div class="container about-layout">
+        <div class="about-card-main">
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>À propos</p>
+          <h2>AMADOU JANGALMA, une aide scolaire simple et accessible</h2>
+          <p class="section-lead">
+            Notre objectif est d'aider chaque élève à apprendre à son rythme, avec des ressources claires
+            et utiles du primaire jusqu'à la terminale.
+          </p>
+          <div class="about-points">
+            <div class="about-point">
+              <span class="about-point-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v18"/><path d="M5 7h14"/><path d="M7 7c0 4-2 6-2 6h4s-2-2-2-6z"/><path d="M17 7c0 4-2 6-2 6h4s-2-2-2-6z"/></svg>
+              </span>
+              <div>
+                <h3>Accessible</h3>
+                <p>Un site simple à utiliser sur téléphone, tablette ou ordinateur.</p>
+              </div>
+            </div>
+            <div class="about-point">
+              <span class="about-point-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h10"/></svg>
+              </span>
+              <div>
+                <h3>Bien organisé</h3>
+                <p>Des ressources classées par niveau, matière et type.</p>
+              </div>
+            </div>
+            <div class="about-point">
+              <span class="about-point-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-4.4-7-10.2a4.2 4.2 0 0 1 7-2.8 4.2 4.2 0 0 1 7 2.8C19 16.6 12 21 12 21z"/></svg>
+              </span>
+              <div>
+                <h3>Motivant</h3>
+                <p>Apprendre avec des formats variés pour garder l'envie de progresser.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-side">
+          <div class="about-side-card">
+            <p class="about-side-label">Comment l'utiliser</p>
+            <ol class="step-list">
+              <li class="step-list-item">
+                <span class="step-num">1</span>
+                <div>
+                  <p class="step-title">Choisis ton niveau</p>
+                  <p class="step-text">Primaire, collège ou lycée.</p>
+                </div>
+              </li>
+              <li class="step-list-item">
+                <span class="step-num">2</span>
+                <div>
+                  <p class="step-title">Trouve une ressource</p>
+                  <p class="step-text">Vidéo, livre ou exercice selon ton besoin.</p>
+                </div>
+              </li>
+              <li class="step-list-item">
+                <span class="step-num">3</span>
+                <div>
+                  <p class="step-title">Entraîne-toi</p>
+                  <p class="step-text">Ouvre la ressource et fais l'exercice du jour.</p>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+      <div class="container">
+        <div class="cta-banner">
+          <div class="cta-copy">
+            <p class="eyebrow eyebrow-light"><span class="eyebrow-dot" aria-hidden="true"></span>Prêt à commencer ?</p>
+            <h2>Avance à ton rythme avec AMADOU JANGALMA</h2>
+            <p>Des ressources utiles pour apprendre chaque jour, du primaire à la terminale.</p>
+          </div>
+          <div class="cta-action">
+            <a href="#ressources" class="btn btn-white">Voir les ressources</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand-col">
+        <div class="brand brand-footer">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" width="24" height="24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M16 3L28 9L16 15L4 9L16 3Z" fill="currentColor" fill-opacity="0.95"/>
+              <path d="M7 11.5V17C7 19.8 11 22.5 16 22.5C21 22.5 25 19.8 25 17V11.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+              <path d="M28 9V16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+              <circle cx="28" cy="17.5" r="1.2" fill="currentColor"/>
+            </svg>
+          </span>
+          <span class="brand-name">AMADOU <span class="brand-accent">JANGALMA</span></span>
+        </div>
+        <p class="footer-tagline">Apprendre, réviser et réussir du primaire à la terminale.</p>
+      </div>
+
+      <div class="footer-links">
+        <div class="footer-col">
+          <p class="footer-title">Niveaux</p>
+          <ul>
+            <li><button type="button" class="footer-link" data-footer-level="Primaire">Primaire</button></li>
+            <li><button type="button" class="footer-link" data-footer-level="Collège">Collège</button></li>
+            <li><button type="button" class="footer-link" data-footer-level="Lycée">Lycée / Terminale</button></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <p class="footer-title">Ressources</p>
+          <ul>
+            <li><button type="button" class="footer-link" data-footer-type="Vidéo">Vidéos</button></li>
+            <li><button type="button" class="footer-link" data-footer-type="Livre">Livres</button></li>
+            <li><button type="button" class="footer-link" data-footer-type="Exercice">Exercices</button></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <p class="footer-title">Plateforme</p>
+          <ul>
+            <li><a class="footer-link" href="#apropos">À propos</a></li>
+            <li><a class="footer-link" href="#exercice-jour">Exercice du jour</a></li>
+            <li><a class="footer-link" href="#ressources">Toutes les ressources</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="currentYear"></span> AMADOU JANGALMA. Tous droits réservés.</p>
+      <p class="footer-note">Fait pour aider les élèves à réussir.</p>
+    </div>
+  </footer>
+
+  <!-- Resource Modal -->
+  <div class="modal" id="resourceModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-panel" role="document">
+      <div class="modal-header">
+        <div class="modal-header-text">
+          <p class="modal-type" id="modalType"></p>
+          <h2 class="modal-title" id="modalTitle">Ressource</h2>
+        </div>
+        <button type="button" class="modal-close" id="modalClose" aria-label="Fermer">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12"/><path d="M18 6 6 18"/></svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <div class="modal-media" id="modalMedia" hidden></div>
+        <div class="modal-meta" id="modalMeta"></div>
+        <p class="modal-description" id="modalDescription"></p>
+      </div>
+      <div class="modal-footer">
+        <a class="btn btn-primary" id="modalOpenLink" href="#" target="_blank" rel="noopener noreferrer">
+          <span>Ouvrir la ressource</span>
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+        </a>
+        <button type="button" class="btn btn-secondary" id="modalCloseBtn">Fermer</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
