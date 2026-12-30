@@ -12,6 +12,10 @@ Plateforme éducative statique pour aider les élèves du **primaire à la termi
 - 18 ressources vérifiées : vidéos YouTube intégrées, cours rédigés (« À retenir », « Le cours ») et exercices interactifs corrigés dans une fenêtre d’aperçu
 - Interface responsive (téléphone, tablette, ordinateur)
 
+## Site en ligne
+
+https://gbaguidi617.github.io/amadou-jangalma/
+
 ## Lancer le site
 
 Aucune installation nécessaire : ouvrez simplement `index.html` dans un navigateur.
