@@ -12,3 +12,6 @@ Thumbs.db
 # Local environment
 .env
 .env.*
+
+# Setup helper (à lancer localement, ne pas publier)
+push-to-github.ps1
