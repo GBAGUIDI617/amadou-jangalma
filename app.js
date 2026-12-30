@@ -811,14 +811,39 @@ function buildExerciseHtml(exercise) {
   `;
 }
 
+function canEmbedYouTube() {
+  const loc = window.location;
+  if (!loc) return false;
+  const host = String(loc.hostname || '').toLowerCase();
+  const proto = String(loc.protocol || '').toLowerCase();
+  // Les iframes imbriquées (htmlpreview.github.io) et file:// sont bloquées par YouTube.
+  return proto === 'https:' && host !== 'htmlpreview.github.io' && !host.endsWith('.htmlpreview.github.io');
+}
+
 function buildModalMedia(resource, config) {
   if (resource.embed && resource.embed.provider === 'youtube') {
-    const embedUrl = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(resource.embed.id)}?rel=0`;
+    const videoId = encodeURIComponent(resource.embed.id);
+    const safeUrl = escapeHtml(resource.url);
+    const safeTitle = escapeHtml(resource.title);
+
+    if (!canEmbedYouTube()) {
+      return `
+        <a class="video-poster" href="${safeUrl}" target="_blank" rel="noopener noreferrer" aria-label="Regarder ${safeTitle} sur YouTube">
+          <img src="https://i.ytimg.com/vi/${videoId}/hqdefault.jpg" alt="" loading="lazy">
+          <span class="video-poster-play" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="34" height="34" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+          </span>
+          <span class="video-poster-label">Regarder sur YouTube</span>
+        </a>
+      `;
+    }
+
+    const embedUrl = `https://www.youtube-nocookie.com/embed/${videoId}?rel=0`;
     return `
       <div class="video-embed">
         <iframe
           src="${embedUrl}"
-          title="${escapeHtml(resource.title)}"
+          title="${safeTitle}"
           loading="lazy"
           referrerpolicy="strict-origin-when-cross-origin"
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
@@ -826,7 +851,7 @@ function buildModalMedia(resource, config) {
       </div>
       <p class="video-fallback">
         La vidéo ne s’affiche pas ?
-        <a href="${escapeHtml(resource.url)}" target="_blank" rel="noopener noreferrer">Ouvrir directement sur YouTube</a>
+        <a href="${safeUrl}" target="_blank" rel="noopener noreferrer">Ouvrir directement sur YouTube</a>
       </p>
     `;
   }

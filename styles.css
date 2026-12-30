@@ -1952,6 +1952,69 @@ button.footer-link {
   text-underline-offset: 2px;
 }
 
+.video-poster {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid #dce6f2;
+  background: #e9eef5;
+}
+
+.video-poster img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform var(--transition);
+}
+
+.video-poster:hover img {
+  transform: scale(1.03);
+}
+
+.video-poster-play {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 72px;
+  height: 72px;
+  border-radius: 999px;
+  background: rgba(224, 52, 52, 0.95);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-left: 4px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.28);
+  transition: transform var(--transition), background var(--transition);
+}
+
+.video-poster:hover .video-poster-play {
+  transform: translate(-50%, -50%) scale(1.08);
+  background: #c92d2d;
+}
+
+.video-poster-label {
+  position: absolute;
+  bottom: 14px;
+  right: 14px;
+  padding: 7px 13px;
+  border-radius: 999px;
+  background: rgba(20, 32, 48, 0.82);
+  color: #fff;
+  font-size: 0.8rem;
+  font-weight: 800;
+}
+
+.video-poster:focus-visible {
+  outline: 3px solid rgba(47, 111, 237, 0.35);
+  outline-offset: 2px;
+}
+
 .modal-preview {
   display: flex;
   align-items: flex-start;
