@@ -813,16 +813,21 @@ function buildExerciseHtml(exercise) {
 
 function buildModalMedia(resource, config) {
   if (resource.embed && resource.embed.provider === 'youtube') {
-    const embedUrl = `https://www.youtube.com/embed/${encodeURIComponent(resource.embed.id)}`;
+    const embedUrl = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(resource.embed.id)}?rel=0`;
     return `
       <div class="video-embed">
         <iframe
           src="${embedUrl}"
           title="${escapeHtml(resource.title)}"
           loading="lazy"
+          referrerpolicy="strict-origin-when-cross-origin"
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
           allowfullscreen></iframe>
       </div>
+      <p class="video-fallback">
+        La vidéo ne s’affiche pas ?
+        <a href="${escapeHtml(resource.url)}" target="_blank" rel="noopener noreferrer">Ouvrir directement sur YouTube</a>
+      </p>
     `;
   }
   return `

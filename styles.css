@@ -1938,6 +1938,20 @@ button.footer-link {
   display: block;
 }
 
+.video-fallback {
+  margin-top: 10px;
+  font-size: 0.86rem;
+  color: var(--text-muted);
+  text-align: right;
+}
+
+.video-fallback a {
+  color: var(--primary);
+  font-weight: 800;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
 .modal-preview {
   display: flex;
   align-items: flex-start;
