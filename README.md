@@ -9,6 +9,7 @@ Plateforme éducative statique pour aider les élèves du **primaire à la termi
 - Favoris sauvegardés localement dans le navigateur
 - Aperçu détaillé de chaque ressource avec ouverture vers la source
 - Mini-quiz interactif « Exercice du jour » avec correction et score
+- 18 ressources vérifiées : vidéos YouTube intégrées, cours rédigés (« À retenir », « Le cours ») et exercices interactifs corrigés dans une fenêtre d’aperçu
 - Interface responsive (téléphone, tablette, ordinateur)
 
 ## Lancer le site
